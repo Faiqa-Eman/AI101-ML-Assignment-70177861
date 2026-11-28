@@ -18,12 +18,12 @@
 - Notebook: B3_Clothing_Reviews/B3_notebook.ipynb
 - Report: B3_Clothing_Reviews/report/70177861_B3_Report.pdf
 
-## How to run
+## How to run Task A1
 1. `pip install -r requirements.txt`
 2. Open the notebook and choose Run All.
 The dataset is downloaded automatically (see A1_Breast_Cancer/data/README.md).
 
-## How to run
+## How to run Task B3
 1.pip install -r requirements.txt
 2.Open the notebook and choose Run All.
 A1 downloads its dataset automatically. For B3, download the CSV from Kaggle and put it next to the notebook (see B3_Clothing_Reviews/data/README.md).
