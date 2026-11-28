@@ -1,7 +1,7 @@
 AI101 ML Assignment
-Name	<aap ka naam>
+Name	Faiqa Eman
 Roll No	70177861
-Section	<section>
+Section	A
 Graded tasks
 Pool A: A1 Breast Cancer Diagnosis
 Pool B: B3 Clothing Reviews
