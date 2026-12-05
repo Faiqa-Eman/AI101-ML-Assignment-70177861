@@ -5,3 +5,8 @@ seaborn
 scikit-learn
 ucimlrepo
 lightgbm
+torch
+torchvision
+nltk
+kagglehub
+pillow
